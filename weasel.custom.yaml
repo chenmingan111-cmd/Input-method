@@ -1,0 +1,19 @@
+# 注意：patch 必须顶格写，下面的内容必须缩进 2 个空格
+patch:
+  "style/color_scheme": wechat_green
+  "style/horizontal": true
+  "style/layout/corner_radius": 5
+
+  "preset_color_schemes/wechat_green":
+    name: 微信绿
+    author: "Custom"
+    back_color: 0xFFFFFF
+    border_color: 0xEAEAEA
+    text_color: 0x424242
+    hilited_text_color: 0x60C107
+    hilited_back_color: 0xFFFFFF
+    candidate_text_color: 0x333333
+    comment_text_color: 0x999999
+    label_color: 0x999999
+    hilited_candidate_text_color: 0xFFFFFF
+    hilited_candidate_back_color: 0x60C107
